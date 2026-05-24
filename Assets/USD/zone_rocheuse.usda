@@ -1,0 +1,483 @@
+#usda 1.0
+(
+    defaultPrim = "World"
+    metersPerUnit = 1
+    upAxis = "Y"
+)
+
+def Xform "World"
+{
+    def Xform "RockyZone"
+    {
+        def Xform "Rocks"
+        {
+            def Xform "Rock_01"
+            {
+                float3 xformOp:translate = (0.0, 0, 0.0)
+                float3 xformOp:rotateXYZ = (0, 18, 0)
+                float3 xformOp:scale = (1.25, 1.25, 1.25)
+                uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:rotateXYZ", "xformOp:scale"]
+
+                def Mesh "rocks1" (
+                    prepend references = @rocks1.usda@</rocks1>
+                )
+                {
+                }
+            }
+
+            def Xform "Rock_02"
+            {
+                float3 xformOp:translate = (2.4, 0, 0.5)
+                float3 xformOp:rotateXYZ = (0, -37, 0)
+                float3 xformOp:scale = (0.88, 0.88, 0.88)
+                uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:rotateXYZ", "xformOp:scale"]
+
+                def Mesh "rocks2" (
+                    prepend references = @rocks2.usda@</rocks2>
+                )
+                {
+                }
+            }
+
+            def Xform "Rock_03"
+            {
+                float3 xformOp:translate = (-2.5, 0, 0.8)
+                float3 xformOp:rotateXYZ = (0, 81, 0)
+                float3 xformOp:scale = (0.98, 0.98, 0.98)
+                uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:rotateXYZ", "xformOp:scale"]
+
+                def Mesh "rocks3" (
+                    prepend references = @rocks3.usda@</rocks3>
+                )
+                {
+                }
+            }
+
+            def Xform "Rock_04"
+            {
+                float3 xformOp:translate = (0.9, 0, 2.8)
+                float3 xformOp:rotateXYZ = (0, 130, 0)
+                float3 xformOp:scale = (0.78, 0.78, 0.78)
+                uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:rotateXYZ", "xformOp:scale"]
+
+                def Mesh "rocks1" (
+                    prepend references = @rocks1.usda@</rocks1>
+                )
+                {
+                }
+            }
+
+            def Xform "Rock_05"
+            {
+                float3 xformOp:translate = (-1.8, 0, 2.1)
+                float3 xformOp:rotateXYZ = (0, -12, 0)
+                float3 xformOp:scale = (1.12, 1.12, 1.12)
+                uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:rotateXYZ", "xformOp:scale"]
+
+                def Mesh "rocks2" (
+                    prepend references = @rocks2.usda@</rocks2>
+                )
+                {
+                }
+            }
+
+            def Xform "Rock_06"
+            {
+                float3 xformOp:translate = (3.0, 0, -2.0)
+                float3 xformOp:rotateXYZ = (0, 58, 0)
+                float3 xformOp:scale = (0.84, 0.84, 0.84)
+                uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:rotateXYZ", "xformOp:scale"]
+
+                def Mesh "rocks3" (
+                    prepend references = @rocks3.usda@</rocks3>
+                )
+                {
+                }
+            }
+
+            def Xform "Rock_07"
+            {
+                float3 xformOp:translate = (-3.0, 0, -2.2)
+                float3 xformOp:rotateXYZ = (0, 5, 0)
+                float3 xformOp:scale = (0.92, 0.92, 0.92)
+                uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:rotateXYZ", "xformOp:scale"]
+
+                def Mesh "rocks1" (
+                    prepend references = @rocks1.usda@</rocks1>
+                )
+                {
+                }
+            }
+
+            def Xform "Rock_08"
+            {
+                float3 xformOp:translate = (4.6, 0, 0.9)
+                float3 xformOp:rotateXYZ = (0, 172, 0)
+                float3 xformOp:scale = (0.76, 0.76, 0.76)
+                uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:rotateXYZ", "xformOp:scale"]
+
+                def Mesh "rocks2" (
+                    prepend references = @rocks2.usda@</rocks2>
+                )
+                {
+                }
+            }
+
+            def Xform "Rock_09"
+            {
+                float3 xformOp:translate = (-4.7, 0, 1.1)
+                float3 xformOp:rotateXYZ = (0, 44, 0)
+                float3 xformOp:scale = (0.72, 0.72, 0.72)
+                uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:rotateXYZ", "xformOp:scale"]
+
+                def Mesh "rocks3" (
+                    prepend references = @rocks3.usda@</rocks3>
+                )
+                {
+                }
+            }
+
+            def Xform "Rock_10"
+            {
+                float3 xformOp:translate = (-0.2, 0, -4.5)
+                float3 xformOp:rotateXYZ = (0, 95, 0)
+                float3 xformOp:scale = (0.86, 0.86, 0.86)
+                uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:rotateXYZ", "xformOp:scale"]
+
+                def Mesh "rocks1" (
+                    prepend references = @rocks1.usda@</rocks1>
+                )
+                {
+                }
+            }
+
+            def Xform "Rock_11"
+            {
+                float3 xformOp:translate = (-1.6, 0, -4.0)
+                float3 xformOp:rotateXYZ = (0, -25, 0)
+                float3 xformOp:scale = (0.78, 0.78, 0.78)
+                uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:rotateXYZ", "xformOp:scale"]
+
+                def Mesh "rocks2" (
+                    prepend references = @rocks2.usda@</rocks2>
+                )
+                {
+                }
+            }
+
+            def Xform "Rock_12"
+            {
+                float3 xformOp:translate = (3.8, 0, 3.2)
+                float3 xformOp:rotateXYZ = (0, 140, 0)
+                float3 xformOp:scale = (0.74, 0.74, 0.74)
+                uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:rotateXYZ", "xformOp:scale"]
+
+                def Mesh "rocks3" (
+                    prepend references = @rocks3.usda@</rocks3>
+                )
+                {
+                }
+            }
+
+            def Xform "Rock_13"
+            {
+                float3 xformOp:translate = (6.8, 0, 3.8)
+                float3 xformOp:rotateXYZ = (0, 24, 0)
+                float3 xformOp:scale = (0.82, 0.82, 0.82)
+                uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:rotateXYZ", "xformOp:scale"]
+
+                def Mesh "rocks1" (
+                    prepend references = @rocks1.usda@</rocks1>
+                )
+                {
+                }
+            }
+
+            def Xform "Rock_14"
+            {
+                float3 xformOp:translate = (-6.8, 0, 4.0)
+                float3 xformOp:rotateXYZ = (0, -48, 0)
+                float3 xformOp:scale = (0.76, 0.76, 0.76)
+                uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:rotateXYZ", "xformOp:scale"]
+
+                def Mesh "rocks2" (
+                    prepend references = @rocks2.usda@</rocks2>
+                )
+                {
+                }
+            }
+
+            def Xform "Rock_15"
+            {
+                float3 xformOp:translate = (-6.4, 0, -4.6)
+                float3 xformOp:rotateXYZ = (0, 112, 0)
+                float3 xformOp:scale = (0.8, 0.8, 0.8)
+                uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:rotateXYZ", "xformOp:scale"]
+
+                def Mesh "rocks3" (
+                    prepend references = @rocks3.usda@</rocks3>
+                )
+                {
+                }
+            }
+
+            def Xform "Rock_16"
+            {
+                float3 xformOp:translate = (6.0, 0, -6.0)
+                float3 xformOp:rotateXYZ = (0, 76, 0)
+                float3 xformOp:scale = (0.78, 0.78, 0.78)
+                uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:rotateXYZ", "xformOp:scale"]
+
+                def Mesh "rocks1" (
+                    prepend references = @rocks1.usda@</rocks1>
+                )
+                {
+                }
+            }
+        }
+
+        def Xform "Bushes"
+        {
+            def Xform "Bush_01"
+            {
+                float3 xformOp:translate = (8.8, 0, -7.0)
+                float3 xformOp:rotateXYZ = (0, 30, 0)
+                float3 xformOp:scale = (0.65, 0.65, 0.65)
+                uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:rotateXYZ", "xformOp:scale"]
+
+                def Mesh "bush_oak" (
+                    prepend references = @bush_oak.usda@</bush_oak>
+                )
+                {
+                }
+            }
+
+            def Xform "Bush_02"
+            {
+                float3 xformOp:translate = (-8.8, 0, 4.2)
+                float3 xformOp:rotateXYZ = (0, 140, 0)
+                float3 xformOp:scale = (0.7, 0.7, 0.7)
+                uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:rotateXYZ", "xformOp:scale"]
+
+                def Mesh "bush_birch" (
+                    prepend references = @bush_birch.usda@</bush_birch>
+                )
+                {
+                }
+            }
+
+            def Xform "Bush_03"
+            {
+                float3 xformOp:translate = (8.6, 0, 7.4)
+                float3 xformOp:rotateXYZ = (0, -55, 0)
+                float3 xformOp:scale = (0.8, 0.8, 0.8)
+                uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:rotateXYZ", "xformOp:scale"]
+
+                def Mesh "bush_pine" (
+                    prepend references = @bush_pine.usda@</bush_pine>
+                )
+                {
+                }
+            }
+
+            def Xform "Bush_04"
+            {
+                float3 xformOp:translate = (-8.2, 0, -7.2)
+                float3 xformOp:rotateXYZ = (0, 5, 0)
+                float3 xformOp:scale = (0.6, 0.6, 0.6)
+                uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:rotateXYZ", "xformOp:scale"]
+
+                def Mesh "bush_oak" (
+                    prepend references = @bush_oak.usda@</bush_oak>
+                )
+                {
+                }
+            }
+
+            def Xform "Bush_05"
+            {
+                float3 xformOp:translate = (-8.6, 0, -4.2)
+                float3 xformOp:rotateXYZ = (0, 92, 0)
+                float3 xformOp:scale = (0.62, 0.62, 0.62)
+                uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:rotateXYZ", "xformOp:scale"]
+
+                def Mesh "bush_pine" (
+                    prepend references = @bush_pine.usda@</bush_pine>
+                )
+                {
+                }
+            }
+
+            def Xform "Bush_06"
+            {
+                float3 xformOp:translate = (6.8, 0, -7.4)
+                float3 xformOp:rotateXYZ = (0, -18, 0)
+                float3 xformOp:scale = (0.68, 0.68, 0.68)
+                uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:rotateXYZ", "xformOp:scale"]
+
+                def Mesh "bush_oak" (
+                    prepend references = @bush_oak.usda@</bush_oak>
+                )
+                {
+                }
+            }
+
+            def Xform "Bush_07"
+            {
+                float3 xformOp:translate = (0.0, 0, 8.8)
+                float3 xformOp:rotateXYZ = (0, 46, 0)
+                float3 xformOp:scale = (0.72, 0.72, 0.72)
+                uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:rotateXYZ", "xformOp:scale"]
+
+                def Mesh "bush_birch" (
+                    prepend references = @bush_birch.usda@</bush_birch>
+                )
+                {
+                }
+            }
+
+            def Xform "Bush_08"
+            {
+                float3 xformOp:translate = (0.0, 0, -8.8)
+                float3 xformOp:rotateXYZ = (0, 98, 0)
+                float3 xformOp:scale = (0.68, 0.68, 0.68)
+                uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:rotateXYZ", "xformOp:scale"]
+
+                def Mesh "bush_oak" (
+                    prepend references = @bush_oak.usda@</bush_oak>
+                )
+                {
+                }
+            }
+        }
+
+        def Xform "Trunks"
+        {
+            def Xform "Trunk_01"
+            {
+                float3 xformOp:translate = (-10.0, 0, 7.0)
+                float3 xformOp:rotateXYZ = (0, 17, 0)
+                float3 xformOp:scale = (0.75, 0.75, 0.75)
+                uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:rotateXYZ", "xformOp:scale"]
+
+                def Mesh "tree_trunk_vertical_oak" (
+                    prepend references = @tree_trunk_vertical_oak.usda@</tree_trunk_vertical_oak>
+                )
+                {
+                }
+            }
+
+            def Xform "Trunk_02"
+            {
+                float3 xformOp:translate = (10.2, 0, -7.6)
+                float3 xformOp:rotateXYZ = (10, 88, 6)
+                float3 xformOp:scale = (0.9, 0.9, 0.9)
+                uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:rotateXYZ", "xformOp:scale"]
+
+                def Mesh "tree_trunk_horizontal_oak" (
+                    prepend references = @tree_trunk_horizontal_oak.usda@</tree_trunk_horizontal_oak>
+                )
+                {
+                }
+            }
+
+            def Xform "Trunk_03"
+            {
+                float3 xformOp:translate = (-10.2, 0, 1.8)
+                float3 xformOp:rotateXYZ = (0, 34, -12)
+                float3 xformOp:scale = (0.8, 0.8, 0.8)
+                uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:rotateXYZ", "xformOp:scale"]
+
+                def Mesh "tree_trunk_horizontal_oak" (
+                    prepend references = @tree_trunk_horizontal_oak.usda@</tree_trunk_horizontal_oak>
+                )
+                {
+                }
+            }
+
+            def Xform "Trunk_04"
+            {
+                float3 xformOp:translate = (7.0, 0, 1.1)
+                float3 xformOp:rotateXYZ = (0, 118, 0)
+                float3 xformOp:scale = (0.72, 0.72, 0.72)
+                uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:rotateXYZ", "xformOp:scale"]
+
+                def Mesh "tree_trunk_vertical_oak" (
+                    prepend references = @tree_trunk_vertical_oak.usda@</tree_trunk_vertical_oak>
+                )
+                {
+                }
+            }
+
+            def Xform "Trunk_05"
+            {
+                float3 xformOp:translate = (-7.2, 0, -1.4)
+                float3 xformOp:rotateXYZ = (8, 35, 0)
+                float3 xformOp:scale = (0.76, 0.76, 0.76)
+                uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:rotateXYZ", "xformOp:scale"]
+
+                def Mesh "tree_trunk_horizontal_oak" (
+                    prepend references = @tree_trunk_horizontal_oak.usda@</tree_trunk_horizontal_oak>
+                )
+                {
+                }
+            }
+
+            def Xform "Trunk_06"
+            {
+                float3 xformOp:translate = (8.8, 0, 8.4)
+                float3 xformOp:rotateXYZ = (0, 118, 0)
+                float3 xformOp:scale = (0.72, 0.72, 0.72)
+                uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:rotateXYZ", "xformOp:scale"]
+
+                def Mesh "tree_trunk_vertical_oak" (
+                    prepend references = @tree_trunk_vertical_oak.usda@</tree_trunk_vertical_oak>
+                )
+                {
+                }
+            }
+
+            def Xform "Trunk_07"
+            {
+                float3 xformOp:translate = (-9.2, 0, -8.4)
+                float3 xformOp:rotateXYZ = (0, 35, 0)
+                float3 xformOp:scale = (0.76, 0.76, 0.76)
+                uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:rotateXYZ", "xformOp:scale"]
+
+                def Mesh "tree_trunk_horizontal_oak" (
+                    prepend references = @tree_trunk_horizontal_oak.usda@</tree_trunk_horizontal_oak>
+                )
+                {
+                }
+            }
+
+            def Xform "Trunk_08"
+            {
+                float3 xformOp:translate = (-7.6, 0, 0.0)
+                float3 xformOp:rotateXYZ = (0, 18, 0)
+                float3 xformOp:scale = (0.7, 0.7, 0.7)
+                uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:rotateXYZ", "xformOp:scale"]
+
+                def Mesh "tree_trunk_vertical_oak" (
+                    prepend references = @tree_trunk_vertical_oak.usda@</tree_trunk_vertical_oak>
+                )
+                {
+                }
+            }
+
+            def Xform "Trunk_09"
+            {
+                float3 xformOp:translate = (7.8, 0, 0.0)
+                float3 xformOp:rotateXYZ = (0, -44, 0)
+                float3 xformOp:scale = (0.72, 0.72, 0.72)
+                uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:rotateXYZ", "xformOp:scale"]
+
+                def Mesh "tree_trunk_horizontal_oak" (
+                    prepend references = @tree_trunk_horizontal_oak.usda@</tree_trunk_horizontal_oak>
+                )
+                {
+                }
+            }
+        }
+    }
+}

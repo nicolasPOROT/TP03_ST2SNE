@@ -1,0 +1,291 @@
+#usda 1.0
+(
+    defaultPrim = "bush_birch"
+    endTimeCode = 0
+    metersPerUnit = 1
+    startTimeCode = 0
+    upAxis = "Y"
+)
+
+def Mesh "bush_birch" (
+    prepend apiSchemas = ["MaterialBindingAPI"]
+)
+{
+    uniform bool doubleSided
+    float3[] extent = [(-0.5230592, -0.52305937, -1.7690386), (0.52305907, 0.52305937, 0)]
+    int[] faceVertexCounts = [3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3]
+    int[] faceVertexIndices = [1, 0, 2, 2, 0, 3, 5, 4, 6, 6, 4, 7, 9, 8, 10, 10, 8, 11, 13, 12, 14, 14, 12, 15, 17, 16, 18, 18, 16, 19, 21, 20, 22, 22, 20, 23, 25, 24, 26, 26, 24, 27, 29, 28, 30, 30, 28, 31, 33, 32, 34, 34, 32, 35, 37, 36, 38, 38, 36, 39, 41, 40, 42, 42, 40, 43, 45, 44, 46, 46, 44, 47, 49, 48, 50, 50, 48, 51, 53, 52, 54, 54, 52, 55, 57, 56, 58, 58, 56, 59, 61, 60, 62, 62, 60, 63, 65, 64, 66, 66, 64, 67, 69, 68, 70, 70, 68, 71, 73, 72, 74, 74, 72, 75, 77, 76, 78, 78, 76, 79, 81, 80, 82, 82, 80, 83, 85, 84, 86, 86, 84, 87]
+    rel material:binding = </bush_birch/Materials/lambert_103236>
+    normal3f[] normals = [(-0.7358218, 0, -0.6771753), (-0.7358218, 0, -0.6771753), (-0.7358218, 0, -0.6771753), (-0.7358215, 0, -0.67717546), (0, 0.7358196, -0.6771776), (0, 0.7358196, -0.6771776), (0, 0.7358196, -0.6771776), (0, 0.73581964, -0.67717755), (0.73582196, 0, -0.6771751), (0.73582196, 0, -0.6771751), (0.73582196, 0, -0.6771751), (0.73582214, 0, -0.6771748), (0, -0.73582155, -0.67717546), (0, -0.73582155, -0.67717546), (0, -0.73582155, -0.67717546), (0, -0.73582155, -0.67717546), (-0.70710653, 0, 0.707107), (-0.70710653, 0, 0.707107), (-0.70710653, 0, 0.707107), (-0.7071065, 0, 0.70710707), (0, 0.7071053, 0.70710826), (0, 0.7071053, 0.70710826), (0, 0.7071053, 0.70710826), (0, 0.7071052, 0.70710826), (0.7071066, 0, 0.7071069), (0.7071066, 0, 0.7071069), (0.7071066, 0, 0.7071069), (0.7071065, 0, 0.707107), (0, -0.7071062, 0.70710737), (0, -0.7071062, 0.70710737), (0, -0.7071062, 0.70710737), (0, -0.7071063, 0.7071072), (-1, 0, 0), (-1, 0, 0), (-1, 0, 0), (-1, 0, 0), (0, -1, 0), (0, -1, 0), (0, -1, 0), (0, -1, 0), (0, 1, 0), (0, 1, 0), (0, 1, 0), (0, 1, 0), (1, 0, 0), (1, 0, 0), (1, 0, 0), (1, 0, 0), (0, 0, 1), (0, 0, 1), (0, 0, 1), (0, 0, 1), (0.70710516, 0, -0.7071083), (0.70710516, 0, -0.7071083), (0.70710516, 0, -0.7071083), (0.7071055, 0, -0.70710796), (0, -0.70710516, -0.7071083), (0, -0.70710516, -0.7071083), (0, -0.70710516, -0.7071083), (0, -0.70710516, -0.7071083), (0, 0.7071066, -0.70710695), (0, 0.7071066, -0.70710695), (0, 0.7071066, -0.70710695), (0, 0.7071066, -0.7071069), (-0.70710564, 0, -0.7071079), (-0.70710564, 0, -0.7071079), (-0.70710564, 0, -0.7071079), (-0.7071052, 0, -0.7071083), (-1, 0, 0), (-1, 0, 0), (-1, 0, 0), (-1, 0, 0), (0, -1, 0), (0, -1, 0), (0, -1, 0), (0, -1, 0), (0, 1, 0), (0, 1, 0), (0, 1, 0), (0, 1, 0), (1, 0, 0), (1, 0, 0), (1, 0, 0), (1, 0, 0), (0, 0, -1), (0, 0, -1), (0, 0, -1), (0, 0, -1)]
+    uniform token orientation
+    point3f[] points = [(-0.5230592, -0.52305937, -0.9101095), (-0.42397165, -0.42397177, -1.0177785), (-0.42397165, 0.4239712, -1.0177785), (-0.5230592, 0.52305937, -0.9101095), (0.52305907, 0.52305937, -0.9101095), (-0.5230592, 0.52305937, -0.9101095), (-0.42397165, 0.4239712, -1.0177785), (0.42397165, 0.4239712, -1.0177785), (0.52305907, -0.52305937, -0.9101095), (0.52305907, 0.52305937, -0.9101095), (0.42397165, 0.4239712, -1.0177785), (0.42397165, -0.42397177, -1.0177785), (-0.5230592, -0.52305937, -0.9101095), (0.52305907, -0.52305937, -0.9101095), (0.42397165, -0.42397177, -1.0177785), (-0.42397165, -0.42397177, -1.0177785), (-0.34870616, 0.34870577, 0), (-0.3487062, -0.34870625, 0), (-0.5230592, -0.52305937, -0.17435288), (-0.5230592, 0.52305937, -0.17435288), (-0.34870616, 0.34870577, 0), (-0.5230592, 0.52305937, -0.17435288), (0.52305907, 0.52305937, -0.17435288), (0.3487061, 0.34870577, 0), (0.3487061, 0.34870577, 0), (0.52305907, 0.52305937, -0.17435288), (0.52305907, -0.52305937, -0.17435288), (0.34870607, -0.34870625, 0), (0.34870607, -0.34870625, 0), (0.52305907, -0.52305937, -0.17435288), (-0.5230592, -0.52305937, -0.17435288), (-0.3487062, -0.34870625, 0), (-0.5230592, -0.52305937, -0.9101095), (-0.5230592, 0.52305937, -0.9101095), (-0.5230592, 0.52305937, -0.17435288), (-0.5230592, -0.52305937, -0.17435288), (0.52305907, -0.52305937, -0.9101095), (-0.5230592, -0.52305937, -0.9101095), (-0.5230592, -0.52305937, -0.17435288), (0.52305907, -0.52305937, -0.17435288), (-0.5230592, 0.52305937, -0.9101095), (0.52305907, 0.52305937, -0.9101095), (0.52305907, 0.52305937, -0.17435288), (-0.5230592, 0.52305937, -0.17435288), (0.52305907, 0.52305937, -0.9101095), (0.52305907, -0.52305937, -0.9101095), (0.52305907, -0.52305937, -0.17435288), (0.52305907, 0.52305937, -0.17435288), (-0.34870616, 0.34870577, 0), (0.3487061, 0.34870577, 0), (0.34870607, -0.34870625, 0), (-0.3487062, -0.34870625, 0), (0.4239716, 0.4239712, -1.6277155), (0.28264782, 0.28264806, -1.7690386), (0.28264782, -0.28264806, -1.7690386), (0.4239716, -0.42397177, -1.6277155), (-0.4239716, -0.42397177, -1.6277155), (0.4239716, -0.42397177, -1.6277155), (0.28264782, -0.28264806, -1.7690386), (-0.28264785, -0.28264806, -1.7690386), (0.4239716, 0.4239712, -1.6277155), (-0.4239716, 0.4239712, -1.6277155), (-0.28264785, 0.28264806, -1.7690386), (0.28264782, 0.28264806, -1.7690386), (-0.4239716, 0.4239712, -1.6277155), (-0.4239716, -0.42397177, -1.6277155), (-0.28264785, -0.28264806, -1.7690386), (-0.28264785, 0.28264806, -1.7690386), (-0.4239716, -0.42397177, -1.6277155), (-0.4239716, 0.4239712, -1.6277155), (-0.42397165, 0.4239712, -1.0177785), (-0.42397165, -0.42397177, -1.0177785), (0.4239716, -0.42397177, -1.6277155), (-0.4239716, -0.42397177, -1.6277155), (-0.42397165, -0.42397177, -1.0177785), (0.42397165, -0.42397177, -1.0177785), (-0.4239716, 0.4239712, -1.6277155), (0.4239716, 0.4239712, -1.6277155), (0.42397165, 0.4239712, -1.0177785), (-0.42397165, 0.4239712, -1.0177785), (0.4239716, 0.4239712, -1.6277155), (0.4239716, -0.42397177, -1.6277155), (0.42397165, -0.42397177, -1.0177785), (0.42397165, 0.4239712, -1.0177785), (0.28264782, -0.28264806, -1.7690386), (0.28264782, 0.28264806, -1.7690386), (-0.28264785, 0.28264806, -1.7690386), (-0.28264785, -0.28264806, -1.7690386)]
+    color4f[] primvars:colors (
+        elementSize = 1
+        interpolation = "constant"
+    )
+    color3f[] primvars:displayColor = [(1, 1, 1)] (
+        interpolation = "constant"
+    )
+    float[] primvars:displayOpacity = [1] (
+        interpolation = "constant"
+    )
+    float2[] primvars:st = [(0.7622503, 0.8420514), (0.76587915, 0.84568024), (0.78039455, 0.84568024), (0.7840234, 0.8420514), (0.7840234, 0.8420514), (0.7840234, 0.8420514), (0.78039455, 0.84568024), (0.78039455, 0.84568024), (0.7622503, 0.8420514), (0.7840234, 0.8420514), (0.78039455, 0.84568024), (0.76587915, 0.84568024), (0.7622503, 0.8420514), (0.7622503, 0.8420514), (0.76587915, 0.84568024), (0.76587915, 0.84568024), (0.78039455, 0.82310903), (0.76587915, 0.82310903), (0.7622503, 0.8267379), (0.7840234, 0.8267379), (0.78039455, 0.82310903), (0.7840234, 0.8267379), (0.7840234, 0.8267379), (0.78039455, 0.82310903), (0.78039455, 0.82310903), (0.7840234, 0.8267379), (0.7622503, 0.8267379), (0.76587915, 0.82310903), (0.76587915, 0.82310903), (0.7622503, 0.8267379), (0.7622503, 0.8267379), (0.76587915, 0.82310903), (0.7622503, 0.8420514), (0.7840234, 0.8420514), (0.7840234, 0.8267379), (0.7622503, 0.8267379), (0.7622503, 0.8420514), (0.7622503, 0.8420514), (0.7622503, 0.8267379), (0.7622503, 0.8267379), (0.7840234, 0.8420514), (0.7840234, 0.8420514), (0.7840234, 0.8267379), (0.7840234, 0.8267379), (0.7840234, 0.8420514), (0.7622503, 0.8420514), (0.7622503, 0.8267379), (0.7840234, 0.8267379), (0.78039455, 0.82310903), (0.78039455, 0.82310903), (0.76587915, 0.82310903), (0.76587915, 0.82310903), (0.78039455, 0.8561213), (0.7779753, 0.85854053), (0.7682984, 0.85854053), (0.76587915, 0.8561213), (0.76587915, 0.8561213), (0.76587915, 0.8561213), (0.7682984, 0.85854053), (0.7682984, 0.85854053), (0.78039455, 0.8561213), (0.78039455, 0.8561213), (0.7779753, 0.85854053), (0.7779753, 0.85854053), (0.78039455, 0.8561213), (0.76587915, 0.8561213), (0.7682984, 0.85854053), (0.7779753, 0.85854053), (0.76587915, 0.8561213), (0.78039455, 0.8561213), (0.78039455, 0.84568024), (0.76587915, 0.84568024), (0.76587915, 0.8561213), (0.76587915, 0.8561213), (0.76587915, 0.84568024), (0.76587915, 0.84568024), (0.78039455, 0.8561213), (0.78039455, 0.8561213), (0.78039455, 0.84568024), (0.78039455, 0.84568024), (0.78039455, 0.8561213), (0.76587915, 0.8561213), (0.76587915, 0.84568024), (0.78039455, 0.84568024), (0.7682984, 0.85854053), (0.7779753, 0.85854053), (0.7779753, 0.85854053), (0.7682984, 0.85854053)] (
+        customData = {
+            string sourceMember = "ArbitraryPrimvars"
+        }
+        elementSize = 1
+        interpolation = "varying"
+    )
+    float4[] primvars:tangents = [(0, 1, 0, -1), (0, 1, 0, -1), (0, 1, 0, -1), (0, 1, 0, -1), (1, 0, 0, -1), (1, 0, 0, -1), (1, 0, 0, -1), (1, 0, 0, -1), (0, 1, 0, 1), (0, 1, 0, 1), (0, 1, 0, 1), (0, 1, 0, 1), (1, 0, 0, -1), (1, 0, 0, -1), (1, 0, 0, -1), (1, 0, 0, -1), (0, 1, 0, -1), (0, 1, 0, -1), (0, 1, 0, -1), (0, 1, 0, -1), (1, 0, 0, -1), (1, 0, 0, -1), (1, 0, 0, -1), (1, 0, 0, -1), (0, 1, 0, 1), (0, 1, 0, 1), (0, 1, 0, 1), (0, 1, 0, 1), (1, 0, 0, -1), (1, 0, 0, -1), (1, 0, 0, -1), (1, 0, 0, -1), (0, 1, 0, -1), (0, 1, 0, -1), (0, 1, 0, -1), (0, 1, 0, -1), (1, 0, 0, -1), (1, 0, 0, -1), (1, 0, 0, -1), (1, 0, 0, -1), (1, 0, 0, -1), (1, 0, 0, -1), (1, 0, 0, -1), (1, 0, 0, -1), (0, 1, 0, 1), (0, 1, 0, 1), (0, 1, 0, 1), (0, 1, 0, 1), (1, 0, 0, -1), (1, 0, 0, -1), (1, 0, 0, -1), (1, 0, 0, -1), (0, 1, 0, 1), (0, 1, 0, 1), (0, 1, 0, 1), (0, 1, 0, 1), (1, 0, 0, -1), (1, 0, 0, -1), (1, 0, 0, -1), (1, 0, 0, -1), (1, 0, 0, -1), (1, 0, 0, -1), (1, 0, 0, -1), (1, 0, 0, -1), (0, 1, 0, -1), (0, 1, 0, -1), (0, 1, 0, -1), (0, 1, 0, -1), (0, 1, 0, -1), (0, 1, 0, -1), (0, 1, 0, -1), (0, 1, 0, -1), (1, 0, 0, -1), (1, 0, 0, -1), (1, 0, 0, -1), (1, 0, 0, -1), (1, 0, 0, -1), (1, 0, 0, -1), (1, 0, 0, -1), (1, 0, 0, -1), (0, 1, 0, 1), (0, 1, 0, 1), (0, 1, 0, 1), (0, 1, 0, 1), (1, 0, 0, -1), (1, 0, 0, -1), (1, 0, 0, -1), (1, 0, 0, -1)] (
+        elementSize = 1
+        interpolation = "varying"
+    )
+    uniform token purpose
+    token visibility
+    matrix4d xformOp:transform = ( (1.38046395778656, 0, 2.2490615947390324e-7, 0), (-2.2490615947390324e-7, -1.645641276581955e-7, 1.3804640769958496, 0), (0, -1.3804640769958496, -1.645641276581955e-7, 0), (0, 0, 0, 1) )
+    uniform token[] xformOpOrder = ["xformOp:transform"]
+
+    def Scope "Materials"
+    {
+        def Material "lambert_103236"
+        {
+            token outputs:displacement
+            token outputs:surface.connect = </bush_birch/Materials/lambert_103236/PreviewSurface.outputs:surface>
+            token[] requiredKeywords
+
+            def Shader "PreviewSurface"
+            {
+                uniform token info:id = "UsdPreviewSurface"
+                float inputs:clearcoat = 0
+                float inputs:clearcoatRoughness = 0.01
+                float3 inputs:diffuseColor = (0.18, 0.18, 0.18)
+                float3 inputs:diffuseColor.connect = </bush_birch/Materials/lambert_103236/PreviewSurface/_MainTex.outputs:rgb>
+                float inputs:displacement = 0
+                float3 inputs:emissiveColor = (0, 0, 0)
+                float inputs:ior = 1.5
+                float inputs:metallic = 0
+                float3 inputs:normal = (0, 0, 1)
+                float inputs:occlusion = 1
+                float inputs:opacity = 1
+                float inputs:opacityThreshold = 0
+                float inputs:roughness = 0.5
+                float3 inputs:specularColor = (0.033104748, 0.033104748, 0.033104748)
+                int inputs:useSpecularWorkflow = 0
+                token outputs:displacement
+                token outputs:surface
+                color4f unity:colors:_BaseColor = (1, 1, 1, 1) (
+                    customData = {
+                        string sourceMember = "colorArgs"
+                    }
+                )
+                color4f unity:colors:_Color = (1, 1, 1, 1) (
+                    customData = {
+                        string sourceMember = "colorArgs"
+                    }
+                )
+                color4f unity:colors:_EmissionColor = (0, 0, 0, 0) (
+                    customData = {
+                        string sourceMember = "colorArgs"
+                    }
+                )
+                color4f unity:colors:_SpecColor = (0.033104748, 0.033104748, 0.033104748, 1) (
+                    customData = {
+                        string sourceMember = "colorArgs"
+                    }
+                )
+                float unity:floats:_AddPrecomputedVelocity = 0 (
+                    customData = {
+                        string sourceMember = "floatArgs"
+                    }
+                )
+                float unity:floats:_AlphaClip = 0 (
+                    customData = {
+                        string sourceMember = "floatArgs"
+                    }
+                )
+                float unity:floats:_AlphaToMask = 0 (
+                    customData = {
+                        string sourceMember = "floatArgs"
+                    }
+                )
+                float unity:floats:_Blend = 0 (
+                    customData = {
+                        string sourceMember = "floatArgs"
+                    }
+                )
+                float unity:floats:_BlendModePreserveSpecular = 1 (
+                    customData = {
+                        string sourceMember = "floatArgs"
+                    }
+                )
+                float unity:floats:_BumpScale = 1 (
+                    customData = {
+                        string sourceMember = "floatArgs"
+                    }
+                )
+                float unity:floats:_ClearCoatMask = 0 (
+                    customData = {
+                        string sourceMember = "floatArgs"
+                    }
+                )
+                float unity:floats:_ClearCoatSmoothness = 0 (
+                    customData = {
+                        string sourceMember = "floatArgs"
+                    }
+                )
+                float unity:floats:_Cull = 2 (
+                    customData = {
+                        string sourceMember = "floatArgs"
+                    }
+                )
+                float unity:floats:_Cutoff = 0.5 (
+                    customData = {
+                        string sourceMember = "floatArgs"
+                    }
+                )
+                float unity:floats:_DetailAlbedoMapScale = 1 (
+                    customData = {
+                        string sourceMember = "floatArgs"
+                    }
+                )
+                float unity:floats:_DetailNormalMapScale = 1 (
+                    customData = {
+                        string sourceMember = "floatArgs"
+                    }
+                )
+                float unity:floats:_DstBlend = 0 (
+                    customData = {
+                        string sourceMember = "floatArgs"
+                    }
+                )
+                float unity:floats:_DstBlendAlpha = 0 (
+                    customData = {
+                        string sourceMember = "floatArgs"
+                    }
+                )
+                float unity:floats:_EnvironmentReflections = 1 (
+                    customData = {
+                        string sourceMember = "floatArgs"
+                    }
+                )
+                float unity:floats:_Glossiness = 0.5 (
+                    customData = {
+                        string sourceMember = "floatArgs"
+                    }
+                )
+                float unity:floats:_GlossMapScale = 1 (
+                    customData = {
+                        string sourceMember = "floatArgs"
+                    }
+                )
+                float unity:floats:_GlossyReflections = 1 (
+                    customData = {
+                        string sourceMember = "floatArgs"
+                    }
+                )
+                float unity:floats:_Metallic = 0 (
+                    customData = {
+                        string sourceMember = "floatArgs"
+                    }
+                )
+                float unity:floats:_OcclusionStrength = 1 (
+                    customData = {
+                        string sourceMember = "floatArgs"
+                    }
+                )
+                float unity:floats:_Parallax = 0.02 (
+                    customData = {
+                        string sourceMember = "floatArgs"
+                    }
+                )
+                float unity:floats:_QueueOffset = 0 (
+                    customData = {
+                        string sourceMember = "floatArgs"
+                    }
+                )
+                float unity:floats:_ReceiveShadows = 1 (
+                    customData = {
+                        string sourceMember = "floatArgs"
+                    }
+                )
+                float unity:floats:_Smoothness = 0.5 (
+                    customData = {
+                        string sourceMember = "floatArgs"
+                    }
+                )
+                float unity:floats:_SmoothnessTextureChannel = 0 (
+                    customData = {
+                        string sourceMember = "floatArgs"
+                    }
+                )
+                float unity:floats:_SpecularHighlights = 1 (
+                    customData = {
+                        string sourceMember = "floatArgs"
+                    }
+                )
+                float unity:floats:_SrcBlend = 1 (
+                    customData = {
+                        string sourceMember = "floatArgs"
+                    }
+                )
+                float unity:floats:_SrcBlendAlpha = 1 (
+                    customData = {
+                        string sourceMember = "floatArgs"
+                    }
+                )
+                float unity:floats:_Surface = 0 (
+                    customData = {
+                        string sourceMember = "floatArgs"
+                    }
+                )
+                float unity:floats:_WorkflowMode = 1 (
+                    customData = {
+                        string sourceMember = "floatArgs"
+                    }
+                )
+                float unity:floats:_XRMotionVectorsPass = 1 (
+                    customData = {
+                        string sourceMember = "floatArgs"
+                    }
+                )
+                float unity:floats:_ZWrite = 1 (
+                    customData = {
+                        string sourceMember = "floatArgs"
+                    }
+                )
+                token[] unity:shaderKeywords = []
+                string unity:shaderName = "Universal Render Pipeline/Lit"
+
+                def Shader "uvReader"
+                {
+                    uniform token info:id = "UsdPrimvarReader_float2"
+                    float2 inputs:fallback = (0, 0)
+                    string inputs:varname = "st"
+                    float2 outputs:result
+                }
+
+                def Shader "_MainTex"
+                {
+                    uniform token info:id = "UsdUVTexture"
+                    float4 inputs:bias = (0, 0, 0, 0)
+                    float4 inputs:fallback = (0, 0, 0, 1)
+                    asset inputs:file = @blender_color_pallet.png@
+                    token inputs:isSRGB = "auto"
+                    float4 inputs:scale = (1, 1, 1, 1)
+                    token inputs:sourceColorSpace = "auto"
+                    float2 inputs:st = (0, 0)
+                    float2 inputs:st.connect = </bush_birch/Materials/lambert_103236/PreviewSurface/uvReader.outputs:result>
+                    token inputs:wrapS = "repeat"
+                    token inputs:wrapT = "repeat"
+                    float outputs:a
+                    float outputs:b
+                    float outputs:g
+                    float outputs:r
+                    float3 outputs:rgb
+                    float4 outputs:rgba
+                }
+            }
+        }
+    }
+}
+

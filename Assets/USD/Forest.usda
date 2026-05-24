@@ -1,0 +1,42 @@
+#usda 1.0
+(
+    defaultPrim = "World"
+    metersPerUnit = 1
+    upAxis = "Y"
+)
+
+def Xform "World"
+{
+    def Xform "Zones"
+    {
+        def Xform "ClearingZone_Instance" (
+            prepend references = @zone_clairiere.usda@
+        )
+        {
+            float3 xformOp:translate = (-20.0, 0, 0.0)
+            float3 xformOp:rotateXYZ = (0, 0, 0)
+            float3 xformOp:scale = (1.0, 1.0, 1.0)
+            uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:rotateXYZ", "xformOp:scale"]
+        }
+
+        def Xform "DenseForestZone_Instance" (
+            prepend references = @zone_foret_dense.usda@
+        )
+        {
+            float3 xformOp:translate = (0.0, 0, 0.0)
+            float3 xformOp:rotateXYZ = (0, 0, 0)
+            float3 xformOp:scale = (1.0, 1.0, 1.0)
+            uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:rotateXYZ", "xformOp:scale"]
+        }
+
+        def Xform "RockyZone_Instance" (
+            prepend references = @zone_rocheuse.usda@
+        )
+        {
+            float3 xformOp:translate = (20.0, 0, 0.0)
+            float3 xformOp:rotateXYZ = (0, 0, 0)
+            float3 xformOp:scale = (1.0, 1.0, 1.0)
+            uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:rotateXYZ", "xformOp:scale"]
+        }
+    }
+}
